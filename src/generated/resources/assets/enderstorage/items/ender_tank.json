@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "codechickenlib:class",
+    "class": "velrondevs.enderstorage.client.render.item.EnderTankItemRender"
+  }
+}

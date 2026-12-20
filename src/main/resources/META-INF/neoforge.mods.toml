@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+issueTrackerURL="https://github.com/Velron-Devs/EnderStorage/issues"
+license="${mod_license}"
+
+[[mods]]
+	modId="${mod_id}"
+	displayName="${mod_named}"
+	version="${mod_version}"
+	displayURL="https://www.curseforge.com/minecraft/mc-mods/ender-storage-revived"
+	authors="${mod_authors}"
+	description='''${mod_description}'''
+
+[[dependencies.${mod_id}]]
+	modId="neoforge"
+	type="required"
+	versionRange="[${neo_version},)"
+	ordering="NONE"
+	side="BOTH"
+
+[[dependencies.${mod_id}]]
+	modId="minecraft"
+	type="required"
+	versionRange="[${minecraft_version},)"
+	ordering="NONE"
+	side="BOTH"
+
+[[dependencies.${mod_id}]]
+	modId="codechickenlib"
+	type="required"
+	versionRange="[${ccl_version},)"
+	ordering="AFTER"
+	side="BOTH"

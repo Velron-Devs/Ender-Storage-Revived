@@ -1,0 +1,19 @@
+{
+  "type": "enderstorage:create_recipe",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:blaze_rod",
+    "C": "#c:chests/wooden",
+    "O": "#c:obsidians",
+    "P": "#c:ender_pearls",
+    "W": "#c:wools"
+  },
+  "pattern": [
+    "BWB",
+    "OCO",
+    "BPB"
+  ],
+  "result": {
+    "id": "enderstorage:ender_chest"
+  }
+}

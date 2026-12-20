@@ -1,0 +1,135 @@
+package velrondevs.enderstorage.recipe;
+
+import velrondevs.enderstorage.api.Frequency;
+import velrondevs.enderstorage.init.EnderStorageModContent;
+import velrondevs.codechickenlib.colour.EnumColour;
+import com.mojang.serialization.MapCodec;
+import com.mojang.serialization.codecs.RecordCodecBuilder;
+import net.covers1624.quack.collection.ColUtils;
+import net.minecraft.network.RegistryFriendlyByteBuf;
+import net.minecraft.network.codec.StreamCodec;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.ItemStackTemplate;
+import net.minecraft.world.item.crafting.CraftingInput;
+import net.minecraft.world.item.crafting.CustomRecipe;
+import net.minecraft.world.item.crafting.Ingredient;
+import net.minecraft.world.item.crafting.RecipeSerializer;
+import net.minecraft.world.level.Level;
+import org.jetbrains.annotations.Nullable;
+
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Objects;
+
+/**
+ * Created by covers1624 on 8/07/2017.
+ */
+public class ReColourRecipe extends CustomRecipe {
+
+    public static final MapCodec<ReColourRecipe> MAP_CODEC = RecordCodecBuilder.mapCodec(builder -> builder.group(
+                    ItemStackTemplate.CODEC.fieldOf("result").forGetter(e -> e.result)
+            ).apply(builder, ReColourRecipe::new)
+    );
+
+    public static final StreamCodec<RegistryFriendlyByteBuf, ReColourRecipe> STREAM_CODEC = StreamCodec.composite(
+            ItemStackTemplate.STREAM_CODEC, e -> e.result,
+            ReColourRecipe::new
+    );
+
+    protected final ItemStackTemplate result;
+    protected final Ingredient ingredient;
+
+    public ReColourRecipe(ItemStackTemplate result) {
+        this.result = result;
+        ingredient = Ingredient.of(result.item().value());
+    }
+
+    @Override
+    public boolean matches(CraftingInput inv, Level worldIn) {
+        if (inv.isEmpty()) {
+            return false;
+        }
+        ItemWithPos chest = findChest(inv);
+        if (chest == null || chest.y == 0) {
+            return false;
+        }
+        List<ItemWithPos> validPositions = new ArrayList<>();
+        validPositions.add(chest);
+
+        EnumColour[] colours = findDyes(inv, chest, validPositions);
+        if (colours == null) return false;
+
+        for (int x = 0; x < inv.width(); x++) {
+            for (int y = 0; y < inv.height(); y++) {
+                ItemStack stack = inv.getItem(x + y * inv.width());
+                if (!stack.isEmpty() && !validPositions.contains(new ItemWithPos(x, y, stack))) {
+                    return false;
+                }
+            }
+        }
+        return true;
+    }
+
+    @Override
+    public ItemStack assemble(CraftingInput inv) {
+        ItemWithPos chestPos = findChest(inv);
+        if (chestPos == null) return result.create(); // This should not happen...
+
+        EnumColour[] colours = findDyes(inv, chestPos, null);
+        if (colours == null) return result.create(); // This should also not happen...
+
+        return Frequency.readFromStack(chestPos.stack)
+                .withColours(colours)
+                .writeToStack(result.create());
+    }
+
+    @Override
+    public RecipeSerializer<? extends CustomRecipe> getSerializer() {
+        return EnderStorageModContent.RECOLOUR_RECIPE_SERIALIZER.get();
+    }
+
+    private @Nullable ItemWithPos findChest(CraftingInput inv) {
+        ItemWithPos chest = null;
+        for (int x = 0; x < inv.width(); x++) {
+            for (int y = 0; y < inv.height(); y++) {
+                ItemStack stack = inv.getItem(x, y);
+                if (stack.isEmpty()) continue;
+                if (!ingredient.test(stack)) continue;
+
+                chest = new ItemWithPos(x, y, stack);
+                break;
+            }
+        }
+        return chest;
+    }
+
+    private EnumColour @Nullable [] findDyes(CraftingInput inv, ItemWithPos chest, @Nullable List<ItemWithPos> validPositions) {
+        EnumColour[] colours = new EnumColour[] { null, null, null };
+        for (int x = 0; x < inv.width(); x++) {
+            for (int y = 0; y < chest.y; y++) {
+                ItemStack stack = inv.getItem(x, y);
+                if (stack.isEmpty()) continue;
+
+                EnumColour colour = EnumColour.fromDyeStack(stack);
+                if (colour == null) continue; // Not a dye.
+
+                int effectiveColour = chest.x == x ? 1 : chest.x < x ? 2 : 0;
+
+                if (colours[effectiveColour] != null) {
+                    EnumColour merge = EnumColour.mix(colours[effectiveColour], colour);
+                    if (merge == null || merge == colour) return null;
+
+                    colours[effectiveColour] = merge;
+                } else {
+                    colours[effectiveColour] = colour;
+                }
+                if (validPositions != null) {
+                    validPositions.add(new ItemWithPos(x, y, stack));
+                }
+            }
+        }
+        return !ColUtils.allMatch(colours, Objects::isNull) ? colours : null;
+    }
+
+    private record ItemWithPos(int x, int y, ItemStack stack) { }
+}
