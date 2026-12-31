@@ -1,0 +1,10 @@
+{
+  "item.endersolutions.ender_pouch": "Ender Pouch",
+  "block.endersolutions.ender_chest": "Ender Chest",
+  "endersolutions.command.no_colour": "Invalid color: %s",
+  "endersolutions.command.usage": "enderstorage <freq>|(<colour> <colour> <colour>) [owner]",
+  "endersolutions.command.no_freq": "Invalid freq",
+  "block.endersolutions.ender_tank": "Ender Tank",
+  "endersolutions.command.no_arguments": "Invalid number of arguments",
+  "endersolutions.serverop": "Operator"
+}

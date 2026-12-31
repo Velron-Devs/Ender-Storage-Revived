@@ -112,12 +112,10 @@ jobs:
           COMMIT_MESSAGE: ${{ github.event.head_commit.message }}
           MOD_VERSION: ${{ steps.gradle_props.outputs.mod_version }}
           MC: ${{ steps.gradle_props.outputs.mc_version }}
-          CURSEFORGE_CCL_SLUG: ${{ vars.CURSEFORGE_CCL_SLUG }}
         run: |
           set -euo pipefail
           : "${CURSEFORGE_TOKEN:?Add the CURSEFORGE_TOKEN secret to the repository}"
           : "${CURSEFORGE_PROJECT_ID:?Add the CURSEFORGE_PROJECT_ID variable to the repository}"
-          CURSEFORGE_CCL_SLUG="${CURSEFORGE_CCL_SLUG:-codechicken-lib-1-8}"
 
           RELEASE_TYPE=release
           if [[ "$COMMIT_MESSAGE" =~ \[curseforge\ (alpha|beta|release)\] ]]; then RELEASE_TYPE="${BASH_REMATCH[1]}"; fi
@@ -138,10 +136,8 @@ jobs:
             --arg type "$RELEASE_TYPE" \
             --arg name "EnderStorage-$MC-$MOD_VERSION-NeoForge" \
             --arg mc "$MC" \
-            --arg dep1 "$CURSEFORGE_CCL_SLUG" \
             '{changelog: $changelog, changelogType: "markdown", releaseType: $type, displayName: $name,
-              gameVersionNames: [$mc, "NeoForge", "Java 25", "Client", "Server"],
-              relations: {projects: [{slug: $dep1, type: "requiredDependency"}]}}')
+              gameVersionNames: [$mc, "NeoForge", "Java 25", "Client", "Server"]}')
 
           echo "Uploading $jar to CurseForge as a $RELEASE_TYPE for NeoForge $MC"
           curl -sS --fail-with-body -X POST \

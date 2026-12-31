@@ -2,6 +2,13 @@ This is an unofficial port of the original [EnderStorage](https://www.curseforge
 
 Since the mod is licensed under MIT, I am allowed to fork and update it.
 
+Changes from the original
+-------------------------
+- The mod id was changed to `endersolutions`.
+- CodeChicken Lib is no longer required: the code the mod needs from it is integrated into the mod itself (`velrondevs.endersolutions.lib`).
+- Ported to Minecraft 26.1.2 / NeoForge 26.1.2.120, using the new rendering, fluid and item APIs.
+- Fixed the Ender Tank fluid not being kept when its chunk is loaded again.
+
 EnderStorage
 ============
 EnderStorage is a mod that offers a means to store your items in The END, causing them to be everywhere and nowhere at the same time. All EnderStorage makes use of the magic of colors to link storage with its little piece of The END. Any EnderStorage with the same color code share inventory (even across dimensions). Currently there are three types of storage, EnderChest, EnderPouch, and EnderTank.
@@ -37,6 +44,8 @@ dependencies {
 
 Credits
 -------
+Huge thanks to ChickenBones, covers1624 and Ecu (Christopher R. Thompson) for creating EnderStorage, and to Rosethorns and Soaryn for the tank model and texture.
+
 - Original mod by [ChickenBones and covers1624](https://github.com/TheCBProject/EnderStorage): [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ender-storage-1-8)
 - Ecu (Christopher R. Thompson): original idea, design, chest and pouch texture
 - Rosethorns: tank model
@@ -48,3 +57,5 @@ License
 Released under the MIT License, see [LICENSE.txt](LICENSE.txt).
 
 Copyright (c) 2020 covers1624, ChickenBones, Christopher R. Thompson (Ecu)
+
+Parts of the code in velrondevs.endersolutions.lib come from CodeChicken Lib (LGPL-2.1, Copyright (C) 2013 Chicken-Bones).

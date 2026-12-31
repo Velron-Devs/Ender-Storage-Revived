@@ -1,0 +1,10 @@
+{
+  "item.endersolutions.ender_pouch": "Borsa d'omega",
+  "block.endersolutions.ender_chest": "Baule d'omega",
+  "endersolutions.command.no_colour": "Colore invalido: %s",
+  "endersolutions.command.usage": "enderstorage <frequenza>|(<colore> <colore> <colore>) [proprietario]",
+  "endersolutions.command.no_freq": "Frequenza invalida",
+  "block.endersolutions.ender_tank": "Serbatoio d'omega",
+  "endersolutions.command.no_arguments": "Numero invalido di argomenti",
+  "endersolutions.serverop": "Operatore"
+}

@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "endersolutions:class",
+    "class": "velrondevs.endersolutions.client.render.item.EnderChestItemRender"
+  }
+}

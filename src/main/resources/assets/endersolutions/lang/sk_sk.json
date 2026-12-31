@@ -1,0 +1,10 @@
+{
+  "item.endersolutions.ender_pouch": "Vak z Konca",
+  "block.endersolutions.ender_chest": "Truhlica z Konca",
+  "endersolutions.command.no_colour": "Neplatná farba: %s",
+  "endersolutions.command.usage": "enderstorage <frekvencia>|(<farba> <farba> <farba>) [majiteľ]",
+  "endersolutions.command.no_freq": "Neplatná frekvencia",
+  "block.endersolutions.ender_tank": "Nádrž z Konca",
+  "endersolutions.command.no_arguments": "Nesprávny počet parametrov",
+  "endersolutions.serverop": "Operátor"
+}

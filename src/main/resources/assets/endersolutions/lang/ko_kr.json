@@ -1,0 +1,10 @@
+{
+  "item.endersolutions.ender_pouch": "엔더 파우치",
+  "block.endersolutions.ender_chest": "엔더 체스트",
+  "endersolutions.command.no_colour": "잘못된 색깔: %s",
+  "endersolutions.command.usage": "enderstorage <freq>|(<colour> <colour> <colour>) [owner]",
+  "endersolutions.command.no_freq": "잘못된 주파수",
+  "block.endersolutions.ender_tank": "엔더 탱크",
+  "endersolutions.command.no_arguments": "잘못된 개수의 인수",
+  "endersolutions.serverop": "오퍼레이터"
+}

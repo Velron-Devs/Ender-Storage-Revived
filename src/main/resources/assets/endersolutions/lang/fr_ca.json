@@ -1,0 +1,10 @@
+{
+  "item.endersolutions.ender_pouch": "Sac des limbes",
+  "block.endersolutions.ender_chest": "Coffre des limbes",
+  "endersolutions.command.no_colour": "Couleur invalide : %s",
+  "endersolutions.command.usage": "enderstorage <fréquence>|(<couleur> <couleur> <couleur>) [propriétaire]",
+  "endersolutions.command.no_freq": "Fréquence invalide",
+  "block.endersolutions.ender_tank": "Tank des limbes",
+  "endersolutions.command.no_arguments": "Nombre invalide d'arguments",
+  "endersolutions.serverop": "Opérateur"
+}

@@ -1,0 +1,10 @@
+{
+  "item.endersolutions.ender_pouch": "Międzywymiarowa sakwa",
+  "block.endersolutions.ender_chest": "Międzywymiarowa skrzynia",
+  "endersolutions.command.no_colour": "Nieprawidłowy kolor: %s",
+  "endersolutions.command.usage": "enderstorage <częstotliwość>|(<kolor> <kolor> <kolor>) [właściciel]",
+  "endersolutions.command.no_freq": "Nieprawidłowa częstotliwość",
+  "block.endersolutions.ender_tank": "Międzywymiarowy zbiornik",
+  "endersolutions.command.no_arguments": "Nieprawidłowa ilość argumentów",
+  "endersolutions.serverop": "Operator"
+}

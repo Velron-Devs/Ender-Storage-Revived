@@ -1,0 +1,10 @@
+{
+  "item.endersolutions.ender_pouch": "Эндер-сумка",
+  "block.endersolutions.ender_chest": "Эндер-сундук",
+  "endersolutions.command.no_colour": "Неверный цвет: %s",
+  "endersolutions.command.usage": "enderstorage <частота>|(<цвет> <цвет> <цвет>) [владелец]",
+  "endersolutions.command.no_freq": "Неизвестная частота",
+  "block.endersolutions.ender_tank": "Эндер-резервуар",
+  "endersolutions.command.no_arguments": "Неверное число аргументов",
+  "endersolutions.serverop": "Оператор"
+}

@@ -1,0 +1,9 @@
+{
+  "item.endersolutions.ender_pouch": "Enderbeutel",
+  "block.endersolutions.ender_chest": "Endertruhe",
+  "endersolutions.command.no_colour": "Ungültige Farbe: %s",
+  "endersolutions.command.no_freq": "Ungültige Frequenz",
+  "block.endersolutions.ender_tank": "Endertank",
+  "endersolutions.command.no_arguments": "Ungültige Anzahl an Parametern",
+  "endersolutions.serverop": "enderstorage <Frequenz>|(<Farbe> <Farbe> <Farbe>) [Eigentümer]"
+}

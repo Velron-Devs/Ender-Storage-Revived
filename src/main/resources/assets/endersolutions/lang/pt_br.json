@@ -1,0 +1,10 @@
+{
+  "item.endersolutions.ender_pouch": "Bolsa do Fim",
+  "block.endersolutions.ender_chest": "Baú do Fim",
+  "endersolutions.command.no_colour": "Cor inválida: %s",
+  "endersolutions.command.usage": "/enderstorage <frequência>|(<cor> <cor> <cor>) [dono]",
+  "endersolutions.command.no_freq": "Frequência inválida",
+  "block.endersolutions.ender_tank": "Tanque do Fim",
+  "endersolutions.command.no_arguments": "Número de argumentos inválidos",
+  "endersolutions.serverop": "Operador"
+}

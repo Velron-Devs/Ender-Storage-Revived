@@ -1,0 +1,10 @@
+{
+  "item.endersolutions.ender_pouch": "Bourse du Néant",
+  "block.endersolutions.ender_chest": "Coffre du Néant",
+  "endersolutions.command.no_colour": "Couleur invalide: %s",
+  "endersolutions.command.usage": "enderstorage <fréquence>|(<couleur> <couleur> <couleur>) [propriétaire]",
+  "endersolutions.command.no_freq": "Fréquence invalide",
+  "block.endersolutions.ender_tank": "Réservoir du Néant",
+  "endersolutions.command.no_arguments": "Nombre de fréquences invalide",
+  "endersolutions.serverop": "Opérateur"
+}

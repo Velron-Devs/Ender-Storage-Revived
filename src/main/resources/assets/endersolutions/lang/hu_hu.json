@@ -1,0 +1,10 @@
+{
+  "item.endersolutions.ender_pouch": "Ender táska",
+  "block.endersolutions.ender_chest": "Ender láda",
+  "endersolutions.command.no_colour": "Helytelen szín: %s",
+  "endersolutions.command.usage": "enderstorage <frekv.>|(<szín> <szín> <szín>) [tulaj.]",
+  "endersolutions.command.no_freq": "Helytelen frekv.",
+  "block.endersolutions.ender_tank": "Ender tank",
+  "endersolutions.command.no_arguments": "Érvénytelen számú argumentum",
+  "endersolutions.serverop": "Operátor"
+}

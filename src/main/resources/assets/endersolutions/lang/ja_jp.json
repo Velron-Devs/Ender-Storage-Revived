@@ -1,0 +1,10 @@
+{
+  "item.endersolutions.ender_pouch": "エンダーポーチ",
+  "block.endersolutions.ender_chest": "エンダーチェスト",
+  "endersolutions.command.no_colour": "無効な色です：%s",
+  "endersolutions.command.usage": "enderstorage <freq>|(<colour> <colour> <colour>) [owner]",
+  "endersolutions.command.no_freq": "無効な周波数です",
+  "block.endersolutions.ender_tank": "エンダータンク",
+  "endersolutions.command.no_arguments": "無効な数の引数です",
+  "endersolutions.serverop": "管理者"
+}

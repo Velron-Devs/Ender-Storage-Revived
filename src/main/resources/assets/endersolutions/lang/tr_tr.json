@@ -1,0 +1,10 @@
+{
+  "item.endersolutions.ender_pouch": "Ender Sırt Çantası",
+  "block.endersolutions.ender_chest": "Ender Sandığı",
+  "endersolutions.command.no_colour": "Geçersiz Renk: %s",
+  "endersolutions.command.usage": "enderstorage <frekans>|(<renk> <renk> <renk>) [sahibi]",
+  "endersolutions.command.no_freq": "Geçersiz Frekans",
+  "block.endersolutions.ender_tank": "Ender Sıvı Tankı",
+  "endersolutions.command.no_arguments": "Girdiğiniz bilgiler yanlış",
+  "endersolutions.serverop": "Operatör"
+}

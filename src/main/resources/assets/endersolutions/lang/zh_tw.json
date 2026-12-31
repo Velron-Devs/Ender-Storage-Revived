@@ -1,0 +1,10 @@
+{
+  "item.endersolutions.ender_pouch": "終界袋",
+  "block.endersolutions.ender_chest": "終界箱",
+  "endersolutions.command.no_colour": "顏色參數不正確: %s",
+  "endersolutions.command.usage": "enderstorage <freq>|(<colour> <colour> <colour>) [owner]",
+  "endersolutions.command.no_freq": "頻率參數不正確",
+  "block.endersolutions.ender_tank": "終界蓄水槽",
+  "endersolutions.command.no_arguments": "數量參數不正確",
+  "endersolutions.serverop": "管理員"
+}

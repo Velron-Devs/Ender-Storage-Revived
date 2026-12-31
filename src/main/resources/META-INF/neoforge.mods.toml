@@ -24,10 +24,3 @@ license="${mod_license}"
 	versionRange="[${minecraft_version},)"
 	ordering="NONE"
 	side="BOTH"
-
-[[dependencies.${mod_id}]]
-	modId="codechickenlib"
-	type="required"
-	versionRange="[${ccl_version},)"
-	ordering="AFTER"
-	side="BOTH"

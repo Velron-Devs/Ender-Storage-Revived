@@ -1,0 +1,10 @@
+{
+  "item.endersolutions.ender_pouch": "Vak z Endu",
+  "block.endersolutions.ender_chest": "Truhla z Endu",
+  "endersolutions.command.no_colour": "Neplatná barva: %s",
+  "endersolutions.command.usage": "enderstorage <frekvence>|(<barva> <barva> <barva>) [majitel]",
+  "endersolutions.command.no_freq": "Neplatná frekvence",
+  "block.endersolutions.ender_tank": "Nádrž z Endu",
+  "endersolutions.command.no_arguments": "Nesprávný počet parametrů",
+  "endersolutions.serverop": "Operátor"
+}
